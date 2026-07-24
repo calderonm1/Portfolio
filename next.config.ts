@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 const nextConfig: NextConfig = {
+  basePath: basePath || undefined,
   reactStrictMode: true,
   // Portfolio ships as a fully static site so it can be hosted anywhere
   // (Vercel, Netlify, GitHub Pages, S3, etc.). Remove `output: "export"`
